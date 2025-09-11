@@ -25,8 +25,8 @@ This project is part of learning journey with Python and demonstrates working wi
 
 📦 Installation & Setup
 1. Clone this repository:
-    - git clone https://github.com/yourusername/higher-lower-followers-game.git
-    - cd higher-lower-followers-game
+    - git clone https://github.com/jmbaleyos-linkedin/HigherOrLowerGame.git
+    - cd HigherOrLowerGame
 2. Ensure you have Python 3.x installed.
 3. Run the game:
     - python main.py
